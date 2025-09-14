@@ -1,0 +1,32 @@
+/* Minimal styles for the shooting game scaffold */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  background: #0b1020;
+  color: #e8ecf1;
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 28px;
+  letter-spacing: 0.5px;
+}
+
+#game {
+  width: 480px;
+  height: 720px;
+  background: #101830;
+  border: 1px solid #3a4560;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.35);
+  touch-action: none; /* モバイルでのスクロール・ダブルタップ拡大を抑制 */
+}
